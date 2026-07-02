@@ -140,43 +140,50 @@ function FreeItineraryPage() {
     }));
   };
 
-  const handleSubmit = async (event) => {
-    event.preventDefault();
+const handleSubmit = async (event) => {
+  event.preventDefault();
 
-    console.log('Google Ads private driver lead:', formData);
+  console.log('Google Ads private driver lead:', formData);
 
-    setLoading(true);
-    setErrorMessage('');
+  setLoading(true);
+  setErrorMessage('');
 
-    try {
-      const response = await fetch(FORMSPREE_ENDPOINT, {
-        method: 'POST',
-        body: JSON.stringify({
-          _subject: 'Google Ads Lead - Sri Lanka Private Driver Cost Estimate',
-          leadSource: 'Google Search Ads - Private Driver Landing Page',
-          ...formData,
-        }),
-        headers: {
-          Accept: 'application/json',
-          'Content-Type': 'application/json',
-        },
-      });
+  try {
+    const response = await fetch(FORMSPREE_ENDPOINT, {
+      method: 'POST',
+      body: JSON.stringify({
+        _subject: 'Google Ads Lead - Sri Lanka Private Driver Cost Estimate',
+        leadSource: 'Google Search Ads - Private Driver Landing Page',
+        ...formData,
+      }),
+      headers: {
+        Accept: 'application/json',
+        'Content-Type': 'application/json',
+      },
+    });
 
-      if (!response.ok) {
-        throw new Error('Formspree request failed');
-      }
-
-      setSubmitted(true);
-      setFormData(initialFormData);
-    } catch (error) {
-      console.error('Private driver cost Formspree error:', error);
-      setErrorMessage(
-        'Sorry, we could not submit your request right now. Please try again or message us on WhatsApp.'
-      );
-    } finally {
-      setLoading(false);
+    if (!response.ok) {
+      throw new Error('Formspree request failed');
     }
-  };
+
+    // Google Ads conversion event - Request Quote
+    if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
+      window.gtag('event', 'conversion_event_request_quote_1', {
+        event_timeout: 2000,
+      });
+    }
+
+    setSubmitted(true);
+    setFormData(initialFormData);
+  } catch (error) {
+    console.error('Private driver cost Formspree error:', error);
+    setErrorMessage(
+      'Sorry, we could not submit your request right now. Please try again or message us on WhatsApp.'
+    );
+  } finally {
+    setLoading(false);
+  }
+};
 
   const whatsappUrl = `https://wa.me/94710455391?text=${encodeURIComponent(
     'Hi, I found you on Google. I want a Sri Lanka private driver cost estimate. My travel dates, number of people and route are:'
@@ -518,12 +525,11 @@ function FreeItineraryPage() {
               />
 
               <Input
-                label="Places You Want to Visit"
+                label="Places You Want to Visit (Optional)"
                 name="placesToVisit"
                 value={formData.placesToVisit}
                 onChange={handleChange}
                 placeholder="Example: Sigiriya, Kandy, Ella, Bentota"
-                required
               />
 
               <Select
