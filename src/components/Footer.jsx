@@ -144,12 +144,38 @@ export default function Footer() {
       </div>
 
       {/* BOTTOM BAR */}
-      <div className="border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-6 py-4 text-xs text-[#CDEDED] flex justify-between">
-          <span>© {new Date().getFullYear()} VisitSriLanka</span>
-          
-        </div>
-      </div>
+     {/* BOTTOM BAR */}
+<div className="border-t border-white/10">
+  <div
+    className="mx-auto flex max-w-7xl flex-col items-center
+      px-6 py-8 text-center text-[#CDEDED]"
+  >
+    {/* Copyright */}
+    <p className="text-sm sm:text-base">
+      © {new Date().getFullYear()} Happy Way Travels. All Rights Reserved.
+    </p>
+
+    {/* Small separator */}
+    <div className="my-3 h-px w-20 bg-white/20" />
+
+    {/* Developer details */}
+    <p className="text-sm sm:text-base">
+      Design and Development by{" "}
+      <span className="font-semibold text-[#7EE6E6]">
+        Trust Code
+      </span>
+    </p>
+
+    {/* Phone number */}
+    <a
+      href="tel:+94707590990"
+      className="mt-1 text-sm text-[#CDEDED]
+        transition-colors hover:text-white"
+    >
+      070 759 0990
+    </a>
+  </div>
+</div>
     </footer>
   );
 }

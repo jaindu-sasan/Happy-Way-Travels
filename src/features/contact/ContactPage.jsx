@@ -37,7 +37,7 @@ export default function Contact() {
     <div className="font-poppins text-gray-800">
        <Canonical />
  {/* HERO — Performance Optimized */}
-<section className="relative min-h-[80vh] md:min-h-[70vh] flex items-center pt-20 md:pt-0 pb-20 overflow-hidden">
+<section className="relative min-h-[80vh] md:min-h-[70vh] flex items-center pt-15 md:pt-0 pb-3 overflow-hidden">
   
   {/* Hero Image (High Priority) */}
 <img
