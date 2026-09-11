@@ -44,17 +44,27 @@ export default function Footer() {
               and unforgettable travel experiences.
             </p>
 
-            <div className="flex items-center gap-3 mt-6">
-              {[Facebook, Instagram, Twitter].map((Icon, i) => (
+              <div className="flex items-center gap-3 mt-6">
                 <a
-                  key={i}
-                  href="#"
+                  href="https://www.facebook.com/profile.php?id=61586634754180"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visit Happy Way Travels on Facebook"
                   className="p-2 rounded-full bg-white/10 hover:bg-[#7EE6E6] hover:text-[#0F3F3F] transition"
                 >
-                  <Icon size={16} />
+                  <Facebook size={16} />
                 </a>
-              ))}
-            </div>
+
+                <a
+                  href="https://www.instagram.com/happywaytravels/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visit Happy Way Travels on Instagram"
+                  className="p-2 rounded-full bg-white/10 hover:bg-[#7EE6E6] hover:text-[#0F3F3F] transition"
+                >
+                  <Instagram size={16} />
+                </a>
+              </div>
           </div>
 
           {/* EXPLORE */}

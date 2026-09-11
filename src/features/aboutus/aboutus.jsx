@@ -52,7 +52,7 @@ export default function About() {
         </h2>
 
         <p className="max-w-4xl mx-auto text-lg leading-relaxed text-slate-600">
-          ExploreLanka Travels began with a desire to reveal the true essence of Sri Lanka.
+          Happy Way Travels began with a desire to reveal the true essence of Sri Lanka.
           Since 2015, we have grown into a trusted travel brand offering curated adventures,
           cultural immersion, and personalized tours for travelers worldwide.
         </p>
