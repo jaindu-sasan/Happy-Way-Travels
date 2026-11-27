@@ -61,12 +61,12 @@ export default function HomePage() {
       caption: "Beautiful Mountain Escapes",
     },
     {
-      src: "/assets/homepage/guest-gallery/customer3.JPG",
+      src: "/assets/homepage/guest-gallery/customer3.webp",
       alt: "Demo photo of a tropical beach",
       caption: "Sun-Kissed Beach Days",
     },
     {
-      src: "/assets/homepage/guest-gallery/customer31.JPG",
+      src: "/assets/homepage/guest-gallery/customer31.webp",
       alt: "Demo photo of a coastal landscape",
       caption: "Unforgettable Coastal Views",
     },
