@@ -45,6 +45,88 @@ export default function HomePage() {
     { img: "/assets/homepage/plan_steps/plan-step3.jpg", title: "Relax, We’ll Handle the Details", desc: "From bookings to logistics, our experts ensure everything runs smoothly." },
   ];
 
+  // ---------------- DEMO GUEST PHOTOS & REVIEWS ----------------
+  // SAMPLE CONTENT ONLY: These stock photos and invented reviews are for the layout preview.
+  // Before publishing, replace every entry with genuine, permission-approved customer content.
+  // You can use local images from public/assets/homepage/guest-gallery/ instead of the demo URLs.
+  const guestPhotos = [
+    {
+      src: "/assets/homepage/guest-gallery/customer1.jpeg",
+      alt: "Demo image of friends enjoying time together",
+      caption: "Friends Exploring Together",
+    },
+    {
+      src: "/assets/homepage/guest-gallery/customer2.jpeg",
+      alt: "Demo scenic lake and mountains",
+      caption: "Beautiful Mountain Escapes",
+    },
+    {
+      src: "/assets/homepage/guest-gallery/customer3.JPG",
+      alt: "Demo photo of a tropical beach",
+      caption: "Sun-Kissed Beach Days",
+    },
+    {
+      src: "/assets/homepage/guest-gallery/customer31.JPG",
+      alt: "Demo photo of a coastal landscape",
+      caption: "Unforgettable Coastal Views",
+    },
+    {
+      src: "/assets/homepage/guest-gallery/customer4.JPG",
+      alt: "Demo forest and mountain scenery",
+      caption: "Adventures in Nature",
+    },
+    {
+      src: "/assets/homepage/guest-gallery/customer5.jpeg",
+      alt: "Demo group photograph",
+      caption: "Memories Made Together",
+    },
+     {
+      src: "/assets/homepage/guest-gallery/customer6.JPG",
+      alt: "Demo group photograph",
+      caption: "Memories Made Together",
+    }
+ 
+  ];
+
+  // These testimonials, names, ratings, tours, and portraits are entirely fictional.
+  // Replace with verified customer feedback and photos (with permission) before going live.
+  const customerReviews = [
+    {
+      name: "Emma & Oliver (Sample)",
+      country: "United Kingdom",
+      tour: "7-Day Sri Lanka Highlights",
+      rating: 5,
+      review: "A wonderful sample journey! From beautiful beaches to the hill country, every day felt special. The itinerary was thoughtfully planned.",
+      photo: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&h=200&q=85",
+    },
+    {
+      name: "Michael (Sample)",
+      country: "Australia",
+      tour: "9-Day Family Adventure",
+      rating: 5,
+      review: "Our sample family holiday was filled with unforgettable moments. We especially loved the wildlife experiences and scenic train ride.",
+      photo: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&h=200&q=85",
+    },
+    {
+      name: "Sophie (Sample)",
+      country: "Germany",
+      tour: "10-Day Culture & Nature Tour",
+      rating: 5,
+      review: "This is placeholder feedback to show how a guest story looks. The mix of temples, tea country and nature made the trip memorable.",
+      photo: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&h=200&q=85",
+    },
+    {
+      name: "Daniel (Sample)",
+      country: "United States",
+      tour: "12-Day Sri Lanka Discovery",
+      rating: 5,
+      review: "An example review of a well-paced itinerary, comfortable stays and fantastic landscapes. We would love to explore Sri Lanka again.",
+      photo: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&h=200&q=85",
+    },
+  ];
+
+  const [selectedGuestPhoto, setSelectedGuestPhoto] = useState(null);
+
   const videoRef = useRef(null);
 
 const handleVideoEnded = () => {
@@ -228,6 +310,103 @@ const showT20Section = false;
         </div>
       </section>
 
+     
+
+
+
+{/* -------- REAL TRAVELERS, REAL MEMORIES -------- */}
+<section className="py-16 bg-white">
+  <div className="max-w-6xl mx-auto px-4 sm:px-6">
+
+    {/* HEADING */}
+    <div className="text-center mb-10">
+      <h2 className="text-3xl md:text-4xl font-bold text-[#105050] mb-3 font-[Pacifico]">
+        Real Travelers, Real Memories
+      </h2>
+
+      <p className="text-[#334343]">
+        Explore beautiful moments shared by our travelers
+      </p>
+    </div>
+
+    {/* PHOTO-ONLY INSTAGRAM STYLE GALLERY */}
+    <div className="columns-2 sm:columns-3 lg:columns-4 gap-1 bg-white">
+
+      {guestPhotos.map((photo, index) => (
+        <button
+          key={index}
+          type="button"
+          onClick={() => setSelectedGuestPhoto(photo)}
+          aria-label={`View travel photo ${index + 1}`}
+          className="block w-full mb-1 break-inside-avoid cursor-pointer overflow-hidden !border-0 !shadow-none !rounded-none !p-0 !bg-transparent"
+          style={{
+            background: "transparent",
+            border: "none",
+            padding: 0,
+            marginTop: 0,
+            boxShadow: "none",
+            borderRadius: 0,
+            outline: "none"
+          }}
+        >
+          <img
+            src={photo.src}
+            alt={photo.alt || "Travel Photo"}
+            loading="lazy"
+            className="block w-full h-auto !border-0 !rounded-none !shadow-none !p-0"
+            style={{
+              display: "block",
+              width: "100%",
+              height: "auto",
+              border: "none",
+              borderRadius: 0,
+              padding: 0,
+              background: "transparent",
+              boxShadow: "none"
+            }}
+          />
+        </button>
+      ))}
+
+    </div>
+  </div>
+
+  {/* FULLSCREEN IMAGE VIEWER */}
+  {selectedGuestPhoto && (
+    <div
+      className="fixed inset-0 z-[100] bg-black/95 flex items-center justify-center p-4"
+      onClick={() => setSelectedGuestPhoto(null)}
+    >
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-label="Guest photo viewer"
+        className="relative max-w-5xl w-full flex justify-center"
+        onClick={(e) => e.stopPropagation()}
+      >
+
+        <button
+          type="button"
+          onClick={() => setSelectedGuestPhoto(null)}
+          aria-label="Close photo"
+          className="absolute -top-12 right-0 text-white text-3xl bg-transparent border-0"
+        >
+          ×
+        </button>
+
+        <img
+          src={selectedGuestPhoto.src}
+          alt={selectedGuestPhoto.alt || "Travel Photo"}
+          className="max-w-full max-h-[85vh] w-auto h-auto object-contain border-0 rounded-none"
+        />
+
+      </div>
+    </div>
+  )}
+</section>
+
+
+
       {/* ---------------- BLOG SECTION ---------------- */}
       <section className="py-24 bg-[#F0F0F0]">
         <div className="max-w-6xl mx-auto px-4 mb-12 text-center">
@@ -257,6 +436,67 @@ const showT20Section = false;
               <p className="text-[#010100] text-sm">{item.desc}</p>
             </motion.div>
           ))}
+        </div>
+      </section>
+
+      {/* ---------------- WHAT OUR TRAVELERS SAY (NEW) ---------------- */}
+      <section className="hidden py-20 bg-[#F7FFFE]">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6">
+          <div className="text-center mb-10">
+            <p className="uppercase tracking-[0.2em] text-xs font-semibold text-[#207070] mb-3">Customer Experiences</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-[#105050] mb-3 font-[Pacifico]">What Our Travelers Say</h2>
+            <p className="text-[#334343] max-w-2xl mx-auto">See how guest stories can appear on your homepage.</p>
+            <p className="mt-3 inline-block rounded-full bg-[#E8F8F6] px-4 py-1.5 text-xs font-semibold text-[#105050]">Demo reviews — fictional examples, not customer testimonials</p>
+          </div>
+
+          {customerReviews.length > 0 ? (
+            <Swiper
+              slidesPerView={1.08}
+              spaceBetween={20}
+              breakpoints={{
+                640: { slidesPerView: 1.6 },
+                1024: { slidesPerView: 3 },
+              }}
+              loop={customerReviews.length > 3}
+              autoplay={customerReviews.length > 3 ? { delay: 4500, disableOnInteraction: false } : false}
+              pagination={{ clickable: true }}
+              modules={[Autoplay, Pagination]}
+              className="!pb-12"
+            >
+              {customerReviews.map((item, index) => (
+                <SwiperSlide key={index} className="!h-auto">
+                  <motion.div whileHover={{ y: -4 }} className="h-full rounded-2xl bg-white shadow-md border border-[#E8F8F6] p-6 flex flex-col">
+                    {item.rating > 0 && (
+                      <div className="flex items-center gap-1 mb-5" aria-label={`${item.rating} out of 5 stars`}>
+                        {Array.from({ length: Math.min(5, Math.max(0, item.rating)) }, (_, starIndex) => (
+                          <Star key={starIndex} className="w-5 h-5 text-amber-500 fill-current" />
+                        ))}
+                      </div>
+                    )}
+                    <p className="text-[#334343] text-sm leading-relaxed flex-1 mb-6">“{item.review}”</p>
+                    <div className="flex items-center gap-3 border-t border-[#E8F8F6] pt-4">
+                      {item.photo ? (
+                        <img src={item.photo} alt={item.name || "Traveler"} loading="lazy" className="w-12 h-12 rounded-full object-cover" />
+                      ) : (
+                        <div className="w-12 h-12 rounded-full bg-[#D0F0F0] flex items-center justify-center text-[#105050] font-bold text-lg" aria-hidden="true">{item.name?.charAt(0) || "T"}</div>
+                      )}
+                      <div className="min-w-0">
+                        <h3 className="text-[#105050] font-semibold text-sm">{item.name}</h3>
+                        {item.country && <p className="text-[#556565] text-xs">{item.country}</p>}
+                        {item.tour && <p className="text-[#207070] text-xs mt-1">{item.tour}</p>}
+                      </div>
+                    </div>
+                  </motion.div>
+                </SwiperSlide>
+              ))}
+            </Swiper>
+          ) : (
+            <div className="rounded-3xl border border-[#D0F0F0] bg-white px-6 py-14 text-center shadow-sm">
+              <Star className="w-12 h-12 text-[#207070] mx-auto mb-4" />
+              <h3 className="text-xl font-semibold text-[#105050] mb-2">Traveler stories coming soon</h3>
+              <p className="text-[#334343] max-w-lg mx-auto text-sm">Verified feedback from our guests will be featured here when it is available.</p>
+            </div>
+          )}
         </div>
       </section>
 
