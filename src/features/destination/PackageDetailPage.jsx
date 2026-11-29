@@ -64,9 +64,11 @@ function RecommendedPackages({ currentId }) {
               <p className="text-gray-600 text-sm line-clamp-2 mb-4">
                 {item.description}
               </p>
+              {/*
               <div className="flex justify-between items-center">
                 <span className="text-lg font-bold text-green-900 text-center">${item.price}</span>
               </div>
+              */}
             </div>
           </motion.div>
         ))}
@@ -389,9 +391,11 @@ useEffect(() => {
 
               {/* PRICE + ENQUIRE BUTTON for mobile */}
               <div className="lg:hidden mt-4 mb-8 flex flex-col gap-3 px-4">
+                 {/*
                 <div className="text-center text-xl font-bold text-[#105050]">
                   ${pkg.price} / 2 person
                 </div>
+                 */}
 
                 <button
                   onClick={() => setShowBookingModal(true)}
@@ -504,8 +508,10 @@ useEffect(() => {
           <div className="sticky top-24 self-start">
             <div className="bg-white shadow-xl rounded-2xl p-6 border border-gray-200">
               <div className="mb-6">
+                {/*
                 <span className="text-3xl font-bold text-gray-900">${pkg.price}</span>
                 <span className="text-gray-500 ml-1">2 person</span>
+                */}
               </div>
 
            

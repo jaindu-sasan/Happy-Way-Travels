@@ -61,7 +61,7 @@ export default function HomePage() {
       caption: "Beautiful Mountain Escapes",
     },
     {
-      src: "/assets/homepage/guest-gallery/customer3.webp",
+      src: "/assets/homepage/guest-gallery/customer8.jpg",
       alt: "Demo photo of a tropical beach",
       caption: "Sun-Kissed Beach Days",
     },
@@ -84,7 +84,8 @@ export default function HomePage() {
       src: "/assets/homepage/guest-gallery/customer6.JPG",
       alt: "Demo group photograph",
       caption: "Memories Made Together",
-    }
+    },
+   
  
   ];
 
@@ -243,10 +244,12 @@ const showT20Section = false;
             <h3 className="text-xl font-semibold text-[#105050]">{p.name}</h3>
             <div className="text-sm text-[#334343] mt-1">{p.duration}</div>
             <div className="mt-4 flex items-center justify-between">
+              {/*
               <div>
                 <div className="text-lg font-bold text-[#105050]">USD {p.price.toLocaleString()}</div>
                 <div className="text-xs text-[#556565]">Two Person </div>
               </div>
+              */}
               <div>
                 <Link to={`/sri-lanka-tour-packages/${createSlug(p.name)}`} className="inline-block bg-[#105050] text-white px-4 py-2 rounded-full text-sm font-semibold  transition">
                   View

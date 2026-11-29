@@ -100,6 +100,7 @@ function PackageCard({ pkg, onView }) {
         {/* PRICE + CTA */}
         <div className="mt-5 flex items-center justify-between gap-4">
           {/* PRICE BOX */}
+          {/*
           <div className="bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-2">
             <div className="text-emerald-700 font-bold text-lg">
               USD {formatPrice(pkg.price)}
@@ -108,6 +109,7 @@ function PackageCard({ pkg, onView }) {
               For 2 persons
             </div>
           </div>
+          */}
 
           {/* CTA */}
           <button

@@ -192,9 +192,11 @@ export default function MobileItineraryStory({ pkg, selectedDay, setSelectedDay 
       )}
 
       <div className="lg:hidden mt-4 mb-8 flex flex-col gap-3 px-4">
+        {/*
         <div className="text-center text-xl font-bold text-[#105050]">
           ${pkg.price} / 2 person
         </div>
+        */}
 
         <button
           onClick={() => setShowBookingModal(true)}
