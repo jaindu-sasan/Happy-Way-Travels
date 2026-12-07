@@ -401,7 +401,7 @@ export const packagesdata = [
       {
         title: "Day 6 – Galle Fort, Madu River Safari & Turtle Conservation",
         description: "Explore Galle Fort, enjoy a river safari, visit turtle conservation centers, and return to Negombo.",
-        image: "/assets/package 8/day 6.jpg",
+        image: "/assets/package 8/day 6.webp",
         locations: [
           { name: "Galle Fort", lat: 6.0269, lng: 80.2170 },
           { name: "Madu River Safari (Balapitiya)", lat: 6.2830, lng: 80.0667 },
