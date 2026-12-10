@@ -314,7 +314,66 @@ useEffect(() => {
 
   return (
     <div className="font-poppins text-gray-900">
-    <Canonical path={canonicalPath} /> {/* ✅ add this */}
+<Canonical
+  path={canonicalPath}
+  title={pkg.seoTitle || pkg.name}
+  description={pkg.seoDescription || pkg.description}
+  image={
+    pkg.image ||
+    pkg.itinerary?.[0]?.image ||
+    "/assets/og-image.jpg"
+  }
+/> {/* ✅ add this */}
+
+
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "TouristTrip",
+      "@id": `https://www.happywaytravels.com${canonicalPath}#trip`,
+
+      name: pkg.name,
+      description: pkg.description,
+
+      url: `https://www.happywaytravels.com${canonicalPath}`,
+
+      image: new URL(
+        pkg.image ||
+          pkg.itinerary?.[0]?.image ||
+          "/assets/og-image.jpg",
+        "https://www.happywaytravels.com"
+      ).href,
+
+      touristType: pkg.type,
+
+      provider: {
+        "@type": "TravelAgency",
+        "@id": "https://www.happywaytravels.com/#travelagency",
+        name: "Happy Way Travels",
+        url: "https://www.happywaytravels.com/"
+      },
+
+      itinerary: {
+        "@type": "ItemList",
+        itemListElement: (pkg.itinerary || [])
+          .flatMap((day) => day.locations || [])
+          .filter((location) => location.name)
+          .map((location, index) => ({
+            "@type": "ListItem",
+            position: index + 1,
+            item: {
+              "@type": "Place",
+              name: location.name
+            }
+          }))
+      }
+
+    }).replace(/</g, "\\u003c")
+  }}
+/>
+
       {/* HERO */}
    <section
   className="relative bg-cover bg-center"

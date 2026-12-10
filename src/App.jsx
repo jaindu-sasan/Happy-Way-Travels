@@ -51,7 +51,7 @@ function App() {
               <Route path="/customize-trip" element={<CustomizeTripPage />} />
               <Route path="/about" element={<About />} />
               <Route path="/blog" element={<Blog />} />
-              <Route path="/blog/:id" element={<BlogPost />} />
+              <Route path="/blog/:slug" element={<BlogPost />} />
               <Route path="/t20-world-cup" element={<T20LandingPage />} />
               <Route path="/free-sri-lanka-itinerary" element={<FreeItineraryPage />} />
             </Routes>

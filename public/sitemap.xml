@@ -2,6 +2,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+  <!-- MAIN WEBSITE PAGES -->
+
   <url>
     <loc>https://www.happywaytravels.com/</loc>
   </url>
@@ -19,10 +21,6 @@
   </url>
 
   <url>
-    <loc>https://www.happywaytravels.com/blog</loc>
-  </url>
-
-  <url>
     <loc>https://www.happywaytravels.com/contact</loc>
   </url>
 
@@ -31,7 +29,69 @@
   </url>
 
   <url>
+    <loc>https://www.happywaytravels.com/blog</loc>
+  </url>
+
+  <url>
     <loc>https://www.happywaytravels.com/t20-world-cup</loc>
   </url>
+
+  <!-- SINGLE DAY TOUR PACKAGES -->
+
+  <url>
+    <loc>https://www.happywaytravels.com/sri-lanka-tour-packages/pinnawala-elephant-discovery-sri-lanka-wildlife-day-tour</loc>
+  </url>
+
+  <url>
+    <loc>https://www.happywaytravels.com/sri-lanka-tour-packages/yala-safari-adventure-sri-lanka-wildlife-jeep-safari</loc>
+  </url>
+
+  <url>
+    <loc>https://www.happywaytravels.com/sri-lanka-tour-packages/sinharaja-rainforest-explorer-unesco-nature-day-tour</loc>
+  </url>
+
+  <url>
+    <loc>https://www.happywaytravels.com/sri-lanka-tour-packages/sigiriya-dambulla-heritage-tour-unesco-cultural-day-trip</loc>
+  </url>
+
+  <url>
+    <loc>https://www.happywaytravels.com/sri-lanka-tour-packages/madu-river-safari-galle-heritage-tour-southern-coast-day-trip</loc>
+  </url>
+
+  <url>
+    <loc>https://www.happywaytravels.com/sri-lanka-tour-packages/kandy-cultural-tea-factory-day-tour-sri-lanka-heritage-experience</loc>
+  </url>
+
+  <!-- MULTI DAY TOUR PACKAGES -->
+
+  <url>
+    <loc>https://www.happywaytravels.com/sri-lanka-tour-packages/5-days-sri-lanka-cultural-tour-kandy-tea-plantations-colombo</loc>
+  </url>
+
+  <url>
+    <loc>https://www.happywaytravels.com/sri-lanka-tour-packages/sri-lanka-golden-triangle-tour-6-days-cultural-heritage-journey</loc>
+  </url>
+
+  <url>
+    <loc>https://www.happywaytravels.com/sri-lanka-tour-packages/7-days-sri-lanka-nature-wildlife-tour</loc>
+  </url>
+
+  <url>
+    <loc>https://www.happywaytravels.com/sri-lanka-tour-packages/grand-ceylon-heritage-adventure-expedition-9-days</loc>
+  </url>
+
+  <!-- BLOG ARTICLES -->
+
+<url>
+  <loc>https://www.happywaytravels.com/blog/best-sri-lankan-food-to-try</loc>
+</url>
+
+<url>
+  <loc>https://www.happywaytravels.com/blog/blue-beach-island-sri-lanka</loc>
+</url>
+
+<url>
+  <loc>https://www.happywaytravels.com/blog/sri-lanka-7-day-itinerary</loc>
+</url>
 
 </urlset>

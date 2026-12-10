@@ -220,7 +220,12 @@ function goToDetails(pkgId) {
 
   return (
     <div className="min-h-screen bg-slate-50">
-       <Canonical />
+       <Canonical
+  path="/sri-lanka-tour-packages"
+  title="Sri Lanka Tour Packages & Customized Private Tours"
+  description="Explore Sri Lanka tour packages with flexible itineraries, private drivers, wildlife safaris, cultural attractions and beach holidays. Customize your perfect Sri Lanka trip."
+  image="https://res.cloudinary.com/dx9lsxwg3/image/upload/f_auto,q_auto,w_1600/v1768236258/banner_wbivd7.jpg"
+/>
       {/* HERO */}
 <header className="relative w-full min-h-[60vh] md:h-[70vh]">
   {/* Background Image */}

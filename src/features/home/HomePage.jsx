@@ -640,7 +640,7 @@ function SplitPreviewBlogs({ homeBlogs }) {
             >
               <h3 className="text-xl font-semibold text-[#105050] mb-1">{blog.title}</h3>
               <p className="text-[#010100] text-sm mb-2 line-clamp-2">{blog.excerpt}</p>
-              <Link to={`/blog/${blog.id}`} className="text-[#207070] font-semibold text-sm">
+              <Link to={`/blog/${blog.slug || blog.id}`} className="text-[#207070] font-semibold text-sm">
                 Read More →
               </Link>
             </motion.div>
@@ -674,7 +674,7 @@ function SplitPreviewBlogs({ homeBlogs }) {
                 <div className="p-4 bg-[#F0F0F0]">
                   <h3 className="text-lg font-semibold text-[#105050] mb-1">{blog.title}</h3>
                   <p className="text-[#010100] text-sm line-clamp-2 mb-2">{blog.excerpt}</p>
-                  <Link to={`/blog/${blog.id}`} className="text-[#207070] font-semibold text-sm">
+                  <Link to={`/blog/${blog.slug || blog.id}`}className="text-[#207070] font-semibold text-sm">
                     Read More →
                   </Link>
                 </div>

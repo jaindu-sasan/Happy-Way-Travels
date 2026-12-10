@@ -3,6 +3,8 @@ export const packagesdata = [
     id: 1,
     name: 'Pinnawala Elephant Discovery – Sri Lanka Wildlife Day Tour',
     position: [7.3009, 80.3847],
+    seoTitle: "Pinnawala Elephant Orphanage Day Tour from Colombo",
+    seoDescription: "Visit Pinnawala Elephant Orphanage on a private day tour from Colombo. Experience elephant bathing and discover Sri Lanka’s wildlife.",
     description: 'Visit the famous Pinnawala Elephant Orphanage and witness elephant bathing and feeding on a relaxing day trip from Colombo.',
     image: '/assets/package 1/Pinnawala-Elephant-Encounte.jpg',
     
@@ -30,6 +32,8 @@ export const packagesdata = [
   {
     id: 2,
     name: 'Yala Safari Adventure – Sri Lanka Wildlife Jeep Safari',
+    seoTitle: "Yala National Park Safari Day Tour from Colombo",
+    seoDescription: "Experience an exciting Yala National Park safari with private transport and a safari jeep. Discover leopards, elephants and Sri Lanka’s wildlife.",
     position: [6.3619, 81.5209],
     description: 'Enjoy an exciting wildlife safari at Yala National Park, famous for leopards, elephants, and diverse birdlife.',
     image: '/assets/package 2/Yala Safari Adventure Day Trip.webp',
@@ -58,6 +62,8 @@ export const packagesdata = [
   {
     id: 3,
     name: 'Sinharaja Rainforest Explorer – UNESCO Nature Day Tour',
+    seoTitle: "Sinharaja Rainforest Day Tour Sri Lanka",
+    seoDescription: "Explore the UNESCO-listed Sinharaja Rainforest on a guided nature day tour. Discover endemic birds, tropical wildlife and beautiful rainforest scenery.",
     position: [6.4063, 80.4021],
     description: 'Explore the UNESCO-listed Sinharaja Rainforest and discover Sri Lanka’s rich biodiversity on a guided nature tour.',
     image: '/assets/package 3/Sinharaja Rainforest Explorer.webp',
@@ -86,6 +92,8 @@ export const packagesdata = [
   {
     id: 4,
     name: 'Sigiriya & Dambulla Heritage Tour – UNESCO Cultural Day Trip',
+    seoTitle: "Sigiriya and Dambulla Private Day Tour",
+    seoDescription: "Discover Sigiriya Lion Rock Fortress and Dambulla Cave Temple on a private Sri Lanka cultural day tour. Explore ancient history and UNESCO heritage sites.",
     position: [7.9570, 80.7603],
     description: 'Climb Sigiriya Lion Rock and visit the sacred Dambulla Cave Temple on a cultural heritage day tour.',
     image: '/assets/package 4/Sigiriya & Dambulla Heritage Tour.webp',
@@ -115,6 +123,8 @@ export const packagesdata = [
   {
     id: 5,
     name: 'Madu River Safari & Galle Heritage Tour – Southern Coast Day Trip',
+    seoTitle: "Galle Day Tour from Colombo & Madu River Safari",
+    seoDescription: "Explore Galle Fort, enjoy a Madu River boat safari and visit a turtle hatchery on a private southern Sri Lanka day tour from Colombo.",
     position: [6.2307, 80.0676],
     description: 'Enjoy a scenic southern coast tour featuring a Madu River safari, turtle hatchery, and historic Galle Fort.',
     image: '/assets/package 5/pak5.jpg',
@@ -144,6 +154,8 @@ export const packagesdata = [
   {
     id: 6,
     name: 'Kandy Cultural & Tea Factory Day Tour - Sri Lanka Heritage Experience',
+    seoTitle: "Kandy Day Tour from Colombo with Tea Factory Visit",
+    seoDescription: "Discover Kandy on a private day tour from Colombo. Visit the Temple of the Tooth, Peradeniya Botanical Garden and a Sri Lankan tea factory.",
     position: [7.2906, 80.6337],
     description: 'Visit Sri Lanka’s cultural capital Kandy, including the Temple of the Tooth Relic and Peradeniya Botanical Garden.',
     image: '/assets/package 6/Kandy Cultural & Tea Factory Day Tour.webp',
@@ -172,6 +184,8 @@ export const packagesdata = [
    {
     id: 10,
     name: '5-Days Sri Lanka Cultural Tour – Kandy, Tea Plantations & Colombo',
+    seoTitle: "5 Day Sri Lanka Private Cultural Tour Package",
+    seoDescription: "Explore Sri Lanka in 5 days and 4 nights. Visit Kandy, Pinnawala, tea plantations, botanical gardens and Colombo with private transport.",
     position: [7.2906, 80.6337],
     description: 'Enjoy a 5-day Sri Lanka cultural tour with Kandy, Pinnawala elephants, tea plantations, botanical gardens and Colombo city tour.',
     image: '/assets/package 10/serene-sri-lanka.webp',
@@ -247,6 +261,8 @@ export const packagesdata = [
   {
     id: 7,
     name: 'Sri Lanka Golden Triangle Tour - 6 Days Cultural Heritage Journey',
+    seoTitle: "6 Day Sri Lanka Golden Triangle Private Tour",
+    seoDescription: "Discover Sri Lanka’s cultural heritage on a 6-day private tour covering Sigiriya, Dambulla, Polonnaruwa, Kandy and Colombo.",
     position: [7.2906, 80.6337],
     description: 'Explore Sri Lanka’s Golden Triangle in 6 days. Visit Sigiriya, Dambulla, Polonnaruwa & Kandy with guided cultural city tours.',
     image: '/assets/package 7/day 3.webp',
@@ -334,6 +350,8 @@ export const packagesdata = [
   {
     id: 8,
     name: '7-Days Sri Lanka Nature & Wildlife Tour',
+    seoTitle: "7 Day Sri Lanka Tour Package - Nature & Wildlife",
+    seoDescription: "Explore Sri Lanka in 7 days with Kandy, Ella, Nuwara Eliya, Udawalawe safari, Mirissa beaches and Galle Fort. Enjoy a customized private tour.",
     position: [6.8651, 81.0460],
     description: 'Discover Sri Lanka in 7 days with hill country views, Ella hikes, wildlife safari, Mirissa beaches and historic Galle Fort.',
     image: '/assets/package 8/scenic-ceylon.jpeg',
@@ -436,6 +454,8 @@ export const packagesdata = [
   {
     id: 9,
     name: 'Grand Ceylon Heritage & Adventure Expedition – 9 Days',
+    seoTitle: "9 Day Sri Lanka Private Tour Package & Itinerary",
+    seoDescription: "Experience Sri Lanka in 9 days with Sigiriya, Kandy, Ella, Yala safari, tea plantations, southern beaches and Galle Fort on a private tour.",
     position: [7.9570, 80.7603],
     description: 'Experience Sri Lanka in 9 days. Explore UNESCO sites, tea country, Ella, Yala safari, southern beaches and cultural cities.',
     image: '/assets/package 9/grand-ceylon.webp',

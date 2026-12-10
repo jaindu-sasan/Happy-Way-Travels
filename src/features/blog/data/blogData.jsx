@@ -61,6 +61,7 @@ export const blogPosts = [
 {
     id: 2,
     title: "Sri Lankan Top Dishes You Must Try Like a Local",
+    slug: "best-sri-lankan-food-to-try",
     author: "",
    
     image: "/assets/blog2/blog2banner.webp",
@@ -297,6 +298,7 @@ export const blogPosts = [
 
 {
   id: 6,
+  slug: "blue-beach-island-sri-lanka",
   title: "Blue Beach Island Sri Lanka – Ultimate Camping Experience by the Ocean",
 
   image: "/assets/blog6/blue-beach-island-banner.jpg", // banner image
@@ -370,7 +372,7 @@ export const blogPosts = [
 
   conclusion:
     "Blue Beach Island offers a peaceful coastal escape on Sri Lanka’s southern shoreline. With its unique sandbar access, stunning ocean views, and tranquil sunsets, it is an ideal destination for travelers seeking natural beauty away from busy tourist hotspots."
-}
+},
 
 /*
   id: 7,
@@ -447,6 +449,280 @@ export const blogPosts = [
     "Ella offers a perfect mix of adventure, relaxation, and scenic beauty. With iconic landmarks like Nine Arch Bridge and breathtaking hikes, it’s a must-visit destination for anyone traveling to Sri Lanka."
 }*/
 
+
+{
+  id: 8,
+  slug: "sri-lanka-7-day-itinerary",
+
+  title: "7-Day Sri Lanka Itinerary: Complete Travel Guide 2027",
+
+  seoTitle: "7-Day Sri Lanka Itinerary | Complete Travel Guide 2027",
+
+  seoDescription:
+    "Plan your perfect 7-day Sri Lanka itinerary. Explore Kandy, Ella, tea plantations, wildlife safaris, Mirissa beaches and Galle Fort with expert travel tips.",
+
+  author: "Happy Way Travels",
+
+  date: "2026-12-10",
+
+  category: "Travel Guide",
+
+  image: "/assets/blog8/Ella.png",
+
+  imageAlt: "Scenic landscapes on a seven-day Sri Lanka tour",
+
+  featured: true,
+
+  excerpt:
+    "Planning to spend one week in Sri Lanka? This complete 7-day Sri Lanka itinerary takes you through ancient temples, scenic tea plantations, breathtaking mountains, exciting wildlife safaris and beautiful tropical beaches. Discover where to go, what to do and how to plan your perfect Sri Lankan holiday.",
+
+  content: [
+    {
+      title: "Is 7 Days Enough to Explore Sri Lanka?",
+
+      keyword: "Sri Lanka 7 day itinerary",
+
+      image: "/assets/blog8/customer3.webp",
+
+      description:
+        "Seven days is enough to experience many of Sri Lanka's highlights, especially if you plan your route carefully. First-time visitors can combine cultural attractions, mountain scenery, wildlife and beach experiences in a single trip. However, Sri Lanka has much more to offer, and a longer holiday allows you to explore at a more relaxed pace. Traveling with a private driver can help you make better use of your limited time.",
+
+      highlights: [
+        "Ideal for first-time visitors with limited time",
+        "Experience culture, nature, wildlife and beaches",
+        "Choose a route with fewer unnecessary transfers",
+        "Customize your itinerary according to your interests"
+      ]
+    },
+
+    {
+      title: "Day 1 – Arrival in Sri Lanka and Negombo",
+
+      keyword: "Negombo Sri Lanka itinerary",
+
+      image: "/assets/package 8/day 1.webp",
+
+      description:
+        "Begin your Sri Lankan adventure at Bandaranaike International Airport and transfer to Negombo, a coastal town conveniently located near the airport. After a long international flight, spend your first day relaxing at your accommodation, walking along the beach or enjoying fresh Sri Lankan seafood. If you arrive early, explore the local fishing community and watch the sunset over the Indian Ocean.",
+
+      highlights: [
+        "Airport pickup and hotel transfer",
+        "Negombo Beach",
+        "Fresh local seafood",
+        "Relax after your international flight",
+        "Overnight stay in Negombo"
+      ]
+    },
+
+    {
+      title: "Day 2 – Pinnawala and the Cultural City of Kandy",
+
+      keyword: "Kandy Sri Lanka travel itinerary",
+
+      image: "/assets/package 8/day 2.webp",
+
+      description:
+        "Travel towards Kandy, one of Sri Lanka's most important cultural destinations. Depending on your interests, stop at Pinnawala Elephant Orphanage or choose an alternative nature experience. Continue to Kandy and visit the sacred Temple of the Tooth Relic, explore the peaceful surroundings of Kandy Lake and experience traditional Sri Lankan culture. In the evening, enjoy an optional cultural dance performance.",
+
+      highlights: [
+        "Optional Pinnawala Elephant Orphanage visit",
+        "Temple of the Sacred Tooth Relic",
+        "Kandy Lake",
+        "Traditional cultural dance show",
+        "Overnight stay in Kandy"
+      ]
+    },
+
+    {
+      title: "Day 3 – Tea Plantations, Nuwara Eliya and Ella",
+
+      keyword: "Nuwara Eliya Ella Sri Lanka itinerary",
+
+      image: "/assets/package 8/day 3.webp",
+
+      description:
+        "Discover Sri Lanka's beautiful hill country as you travel from Kandy towards Ella. Visit the Royal Botanical Gardens in Peradeniya if time permits, explore green tea plantations and learn how world-famous Ceylon tea is produced at a local tea factory. Enjoy the cool mountain climate, scenic viewpoints and waterfalls around Nuwara Eliya before continuing to Ella. This is a full travel day, so keep sightseeing flexible and allow enough time for winding mountain roads.",
+
+      highlights: [
+        "Royal Botanical Gardens",
+        "Ceylon tea plantation and factory",
+        "Nuwara Eliya hill country",
+        "Scenic mountains and waterfalls",
+        "Overnight stay in Ella"
+      ]
+    },
+
+    {
+      title: "Day 4 – Ella Highlights and Udawalawe Wildlife Safari",
+
+      keyword: "Ella and Udawalawe safari itinerary",
+
+      image: "/assets/package 8/day 4.webp",
+
+      description:
+        "Start your morning in Ella, surrounded by misty mountains and lush greenery. Visit the iconic Nine Arch Bridge and enjoy the panoramic views from Little Adam's Peak. Continue towards Udawalawe National Park for a wildlife safari, where you may encounter wild elephants, water buffalo, crocodiles and numerous bird species. Wildlife sightings are never guaranteed. If you prefer a relaxed holiday, stay overnight near Udawalawe and continue to the coast the following morning instead of rushing through every activity.",
+
+      highlights: [
+        "Nine Arch Bridge",
+        "Little Adam's Peak",
+        "Udawalawe National Park",
+        "Wildlife jeep safari",
+        "Flexible transfer to Mirissa or overnight near Udawalawe"
+      ]
+    },
+
+    {
+      title: "Day 5 – Relax on the Beautiful Beaches of Mirissa",
+
+      keyword: "Mirissa beach Sri Lanka holiday",
+
+      image: "/assets/package 8/day 5.webp",
+
+      description:
+        "After several days of exploring Sri Lanka's cultural and natural attractions, spend a relaxing day on the southern coast. Mirissa is known for its tropical beaches, coastal scenery and beachside restaurants. Visit Coconut Tree Hill, enjoy fresh seafood or simply relax beside the ocean. Whale watching may be available during suitable seasons and sea conditions. Choose responsible operators and always follow local swimming safety advice.",
+
+      highlights: [
+        "Mirissa Beach",
+        "Coconut Tree Hill",
+        "Fresh seafood and beachside dining",
+        "Optional seasonal whale watching",
+        "Relaxing coastal experience"
+      ]
+    },
+
+    {
+      title: "Day 6 – Galle Fort and Madu River Safari",
+
+      keyword: "Galle Fort and Madu River safari Sri Lanka",
+
+      image: "/assets/package 8/day 6.webp",
+
+      description:
+        "Explore the historic southern coastline of Sri Lanka. Visit Galle Fort, a UNESCO World Heritage Site featuring colonial architecture, narrow streets, local shops and beautiful ocean views. Continue towards Balapitiya for a boat safari through the mangroves of the Madu River. If you are interested in marine conservation, choose a responsible turtle conservation experience that prioritizes animal welfare. Continue towards Negombo or Colombo for your final overnight stay.",
+
+      highlights: [
+        "UNESCO-listed Galle Fort",
+        "Historic colonial architecture",
+        "Madu River mangrove boat safari",
+        "Optional responsible turtle conservation visit",
+        "Transfer towards Colombo or Negombo"
+      ]
+    },
+
+    {
+      title: "Day 7 – Colombo City Tour and Airport Departure",
+
+      keyword: "Colombo city tour Sri Lanka",
+
+      image: "/assets/package 8/day 7.webp",
+
+      description:
+        "Spend your final day exploring Colombo if your flight departure time allows. Visit popular attractions such as Gangaramaya Temple, Independence Square and Galle Face Green. Discover local markets, purchase souvenirs or enjoy a final Sri Lankan meal before heading to Bandaranaike International Airport. Leave sufficient time for traffic, airport check-in and security procedures.",
+
+      highlights: [
+        "Gangaramaya Temple",
+        "Independence Square",
+        "Galle Face Green",
+        "Last-minute souvenir shopping",
+        "Airport departure transfer"
+      ]
+    },
+
+    {
+      title: "Best Time to Visit Sri Lanka for a 7-Day Holiday",
+
+      keyword: "best time to visit Sri Lanka",
+
+      image: "/assets/blog8/Sri Lanka beach.jpg",
+
+      description:
+        "Sri Lanka is a year-round destination, but weather conditions vary between regions because of the island's monsoon seasons. For this particular itinerary covering the hill country and southern coast, December to April is generally a favorable period. Travelers visiting between May and September may prefer an itinerary that includes the eastern coastline. Weather is never guaranteed, so adjust your activities according to local forecasts and sea conditions.",
+
+      highlights: [
+        "December to April: generally favorable for the south and west coasts",
+        "May to September: consider east coast destinations",
+        "Hill country weather can change throughout the year",
+        "Check local weather before traveling"
+      ]
+    },
+
+    {
+      title: "How Much Does a 7-Day Sri Lanka Holiday Cost?",
+
+      keyword: "Sri Lanka 7 day trip cost",
+
+      image: "/assets/package 8/day 1.webp",
+
+      description:
+        "The cost of a seven-day Sri Lanka holiday depends on your accommodation preferences, travel dates, group size, transportation and planned activities. Budget travelers may choose guesthouses and public transportation, while couples and families may prefer private vehicles and comfortable hotels. Safari fees, attraction entrance tickets, meals and optional experiences should also be considered. Request a personalized quotation based on your travel dates to understand the full cost before booking.",
+
+      highlights: [
+        "Accommodation and hotel category",
+        "Private transport or public transportation",
+        "Attraction entrance fees",
+        "Wildlife safari and activity costs",
+        "Meals and personal expenses",
+        "Request a customized travel quotation"
+      ]
+    },
+
+    {
+      title: "Private Driver or Public Transport in Sri Lanka?",
+
+      keyword: "Sri Lanka itinerary with private driver",
+
+      image: "/assets/blog8/Tropical Hotel Arrival Greeting.webp",
+
+      description:
+        "Sri Lanka offers several ways to travel, including trains, buses, taxis and private vehicles. Public transportation can be an affordable and interesting way to experience local life. However, travelers with only seven days may benefit from a private driver because it allows more flexibility, easier luggage transportation and direct transfers between destinations. Families, couples and small groups often find a customized private itinerary more convenient when visiting several regions in a short period.",
+
+      highlights: [
+        "Flexible sightseeing schedules",
+        "Convenient hotel-to-hotel transfers",
+        "Travel with your luggage comfortably",
+        "Personalized stops along the journey",
+        "Suitable for couples, families and small groups"
+      ]
+    },
+
+    {
+      title: "Essential Sri Lanka Travel Tips for First-Time Visitors",
+
+      keyword: "Sri Lanka travel tips for tourists",
+
+      image: "/assets/blog8/Sri Lanka Tropical Travel Flat Lay.webp",
+
+      description:
+        "Before traveling to Sri Lanka, check the latest official visa requirements for your nationality and arrange suitable travel insurance. Pack lightweight clothing, comfortable walking shoes, sunscreen and a light jacket for the cooler hill country. Dress respectfully when visiting temples by covering your shoulders and knees. Carry some Sri Lankan rupees for smaller purchases and respect local customs, wildlife and natural environments.",
+
+      highlights: [
+        "Check official visa requirements before departure",
+        "Arrange suitable travel insurance",
+        "Pack for tropical and cooler mountain weather",
+        "Dress respectfully at religious sites",
+        "Carry local currency for smaller purchases",
+        "Avoid feeding or disturbing wild animals"
+      ]
+    },
+
+  
+  ],
+
+  conclusion:
+    "A seven-day Sri Lanka itinerary offers a wonderful introduction to the island's culture, landscapes, wildlife and tropical coastline. Whether you are planning a romantic holiday, a family adventure or your first visit to Sri Lanka, Happy Way Travels can help you create a personalized itinerary based on your interests, budget and travel dates. Contact our local travel team to start planning your unforgettable Sri Lankan holiday.",
+
+  relatedTour:
+    "/sri-lanka-tour-packages/7-days-sri-lanka-nature-wildlife-tour",
+
+  ctaTitle: "Ready to Plan Your Sri Lanka Holiday?",
+
+  ctaDescription:
+    "Let Happy Way Travels create a personalized Sri Lanka travel itinerary for your next adventure.",
+
+  ctaLink: "/free-sri-lanka-itinerary",
+
+  ctaButton: "Get Your Free Sri Lanka Itinerary"
+},
 
 
 
