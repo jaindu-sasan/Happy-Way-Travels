@@ -143,7 +143,12 @@ const showT20Section = false;
   return (
     <div className="relative overflow-hidden bg-[#F0F0F0] text-[#010100]">
 
-       <Canonical path="/" />
+       <Canonical
+  path="/"
+  title="Sri Lanka Private Tours & Tour Packages"
+  description="Discover Sri Lanka with customized private tours, local drivers, wildlife safaris and cultural experiences. Plan your perfect holiday with Happy Way Travels."
+  image="/assets/og-image.jpg"
+/>
 
     
 {/* ---------------- HERO SECTION WITH HIGH-QUALITY VIDEO (NO DARKNESS) ---------------- */}
@@ -220,8 +225,8 @@ const showT20Section = false;
   <div className="max-w-6xl mx-auto px-6">
     <div className="flex items-center justify-between mb-8">
       <div>
-        <h2 className="text-3xl font-bold text-[#105050]">Hot Packages</h2>
-        <p className="text-sm text-[#334343] mt-1">Popular journeys curated for discerning travelers</p>
+        <h2 className="text-3xl font-bold text-[#105050]">Popular Sri Lanka Tour Packages</h2>
+        <p className="text-sm text-[#334343] mt-1"ng tra>Explore Sri Lanka with customized private tours,scenic adventures, cultural experiences and wildlife safaris.</p>
       </div>
       <div>
         <Link to="/sri-lanka-tour-packages" className="text-sm text-[#207070] font-semibold hover:underline">See all packages →</Link>
@@ -266,8 +271,9 @@ const showT20Section = false;
             {/* DESTINATIONS CAROUSEL (small hero-style cards) */}
       <section className="py-10 bg-gradient-to-b from-white to-[#F7FFFE]">
         <div className="max-w-6xl mx-auto px-6 mb-6">
-          <h3 className="text-2xl font-bold text-[#105050]">Featured Destinations</h3>
-          <p className="text-sm text-[#334343] mt-1">Handpicked regions for a perfect experience</p>
+          <h2 className="text-2xl font-bold text-[#105050]">Best Places to Visit in Sri Lanka</h2>
+          <p className="text-sm text-[#334343] mt-1"> Discover Sri Lanka's ancient cities, scenic mountains,
+  tropical beaches and unforgettable wildlife experiences</p>
         </div>
 
         <div className="max-w-6xl mx-auto px-6">
@@ -413,8 +419,10 @@ const showT20Section = false;
       {/* ---------------- BLOG SECTION ---------------- */}
       <section className="py-24 bg-[#F0F0F0]">
         <div className="max-w-6xl mx-auto px-4 mb-12 text-center">
-          <h2 className="text-3xl font-bold text-[#105050] mb-3 font-[Pacifico]">From Our Travel Journal</h2>
-          <p className="text-[#010100]">Explore stories, guides, and travel diaries written by our explorers</p>
+          <h2 className="text-3xl font-bold text-[#105050] mb-3 font-[Pacifico]"> Sri Lanka Travel Guides & Tips</h2>
+          <p className="text-[#010100]">Discover the best places to visit in Sri Lanka,
+  travel itineraries, local travel tips and expert
+  advice for planning your perfect holiday</p>
         </div>
         <SplitPreviewBlogs homeBlogs={homeBlogs} />
       </section>
@@ -509,10 +517,13 @@ const showT20Section = false;
   <div className="max-w-5xl mx-auto px-4">
     <p className="uppercase tracking-widest text-[#207070] mb-2 text-sm">3 Steps to Your Perfect Trip</p>
     <h2 className="text-3xl md:text-4xl font-bold text-[#105050] mb-4 font-[Pacifico]">
-      Plan Your Dream Getaway with Expert Guidance
+      Plan Your Perfect Sri Lanka Holiday
     </h2>
     <p className="text-[#010100] max-w-3xl mx-auto mb-12">
-      From exotic escapes to weekend adventures — we’ll craft a travel plan that fits your style, pace, and passions.
+      Whether you are planning a romantic getaway,
+  family holiday or wildlife adventure, our local
+  travel experts will create a personalized Sri Lanka
+  itinerary that fits your interests, budget and travel dates
     </p>
 
     {/* Motion container with stagger (MUCH faster) */}
@@ -551,12 +562,30 @@ const showT20Section = false;
       ))}
     </motion.div>
 
-    <Link
-      to="/contact"
-      className="inline-block bg-[#105050] text-[#F0F0F0] font-semibold px-8 py-3 rounded-full hover:bg-[#206070] transition"
-    >
-      Start Planning Now
-    </Link>
+    <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+
+  <Link
+    to="/contact"
+    className="inline-flex items-center justify-center
+    w-full sm:w-auto bg-[#105050] text-[#F0F0F0]
+    border-2 border-[#105050] font-semibold px-8 py-3
+    rounded-full hover:bg-[#206070] hover:border-[#206070]
+    transition"
+  >
+    Start Planning Now
+  </Link>
+
+  <Link
+    to="/free-sri-lanka-itinerary"
+    className="inline-flex items-center justify-center
+    w-full sm:w-auto border-2 border-[#105050]
+    text-[#105050] font-semibold px-8 py-3 rounded-full
+    hover:bg-[#D0F0F0] transition"
+  >
+    Get Your Free Sri Lanka Itinerary
+  </Link>
+
+</div>
   </div>
 </section>
 

@@ -28,23 +28,27 @@ export default function HeroSlideshow() {
       className="relative isolate h-[100svh] min-h-[700px]
         overflow-hidden bg-[#0f3f3f]"
     >
-      {/* Mobile background image */}
-      <img
-        src="/assets/homepage/hero/hero-sigiriya-mobile.jpg"
-        alt="Sigiriya Rock surrounded by the Sri Lankan landscape"
-        fetchPriority="high"
-        className="absolute inset-0 -z-30 h-full w-full
-          object-cover object-[65%_center] md:hidden"
-      />
+    {/* Responsive Hero Background */}
+<picture className="absolute inset-0 -z-30 block h-full w-full">
 
-      {/* Desktop background image */}
-      <img
-        src="/assets/homepage/hero/hero-ocean2.webp"
-        alt="Sigiriya Rock surrounded by the Sri Lankan landscape"
-        fetchPriority="high"
-        className="absolute inset-0 -z-30 hidden h-full w-full
-          object-cover object-[58%_center] md:block"
-      />
+  {/* Desktop image */}
+  <source
+    media="(min-width: 768px)"
+    srcSet="/assets/homepage/hero/hero-ocean2.webp"
+  />
+
+  {/* Mobile image and fallback */}
+  <img
+    src="/assets/homepage/hero/hero-sigiriya-mobile.jpg"
+    alt=""
+    aria-hidden="true"
+    fetchPriority="high"
+    loading="eager"
+    className="h-full w-full object-cover
+      object-[65%_center] md:object-[58%_center]"
+  />
+
+</picture>
 
       {/* Desktop overlay */}
       <div
